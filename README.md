@@ -21,7 +21,7 @@ Import this GitHub repository into Vercel:
 Use these settings:
 - Framework Preset: Other
 - Build Command: leave empty
-- Output Directory: `. ` (repository root; if Vercel requires a value, use `.`)
+- Output Directory: `.` (repository root)
 - Install Command: leave empty
 
 No environment variables or backend are required for the WhatsApp click-to-chat form. Visitors review the pre-filled message and press Send in WhatsApp.
